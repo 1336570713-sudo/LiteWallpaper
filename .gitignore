@@ -1,0 +1,37 @@
+# Build output
+bin/
+obj/
+[Dd]ebug/
+*.pdb
+*.cache
+*.tlog
+*.log
+
+# Visual Studio / Rider
+.vs/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.pidb
+*.svd
+
+# Portable runtime config (created next to the exe)
+LiteWallpaper.ini
+
+# Third-party installer (not distributed in the source repo; attach it to a GitHub Release)
+tools/LAVFilters-*.exe
+/LAVFilters-*.exe
+
+# Built binaries and archives (distributed via GitHub Releases, not committed)
+/release/
+*.zip
+
+# Diagnostic report
+LiteWallpaper-diag.txt
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
